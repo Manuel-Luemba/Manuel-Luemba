@@ -6,7 +6,7 @@ Crio sistemas **SaaS multi-tenant** pensados para a realidade angolana: escolas,
 - 🔭 Neste momento: **KumbuControl**, POS com controlo de caixa anti-roubo
 - 🧱 Stack principal: **Django / Django Ninja + Vue 3 / Nuxt 3 + PostgreSQL**
 - 🌱 A aprofundar: arquitectura SaaS, PWA offline-first e conformidade AGT (SAF-T)
-- 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · seu-email@exemplo.com
+- 📫 Contacto: https://www.linkedin.com/in/manuel-matoso-pedro-luemba-439b11196/
 
 ---
 
